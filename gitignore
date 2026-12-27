@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Local dataset and extracted images
+brain_tumor_dataset/
+dataset/
+data/
+*.zip
+
+# Generated models and experiment outputs (keep selected result tables/figures only if intentionally committed)
+brain_tumor_outputs/
+*.joblib
+*.pkl
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/
