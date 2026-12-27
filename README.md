@@ -164,7 +164,7 @@ Several improvements remain possible:
 Master's Student in Data & AI Engineering | Machine Learning | Computer Vision | AI Research
 
 - GitHub: [Oussamahassania](https://github.com/Oussamahassania)
-- LinkedIn: [Oussama Hassania](https://linkedin.com/in/oussama-hassania)
+- LinkedIn: [Oussama Hassania](https://www.linkedin.com/in/oussama-hassania-425b582b1/)
 
 ---
 
